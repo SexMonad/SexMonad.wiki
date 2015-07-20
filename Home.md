@@ -8,6 +8,7 @@ Places to try and get a gig
 Frameworks
 
   - [Tidal](http://tidal.lurk.org/)
+  - [PureData](http://puredata.info/)
 
 Links to similar things
 
