@@ -4,3 +4,14 @@ Places to try and get a gig
 
   - Boiler Room - [Berlin](http://boilerroom.tv/channels/berlin/)
   - Cherry Bar
+
+Frameworks
+
+  - [Tidal](http://tidal.lurk.org/)
+
+Links to similar things
+
+  - [Dan Stowell](http://www.mcld.co.uk/)
+  - [Repl-Electric](http://www.repl-electric.com/)
+  - [Kindohm](http://kindohm.com/)
+  - [Toplap](http://toplap.org/wiki/ToplapBands)
